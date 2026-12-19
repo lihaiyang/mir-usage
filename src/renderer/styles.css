@@ -1,0 +1,211 @@
+.mu-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  background: var(--bg-primary, #101012);
+  color: var(--text-primary, #f9fafb);
+  font-family: var(--font-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif);
+  font-size: var(--text-sm, 13px);
+}
+
+.mu-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--bg-secondary, #17171a);
+  border-bottom: 1px solid var(--border-color, rgba(255, 255, 255, 0.1));
+  flex-shrink: 0;
+}
+
+.mu-title {
+  font-weight: 600;
+}
+
+.mu-src {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-secondary, #a1a1aa);
+  font-size: 12px;
+}
+
+.mu-link {
+  border: none;
+  background: none;
+  padding: 0;
+  color: var(--accent, #5686fe);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.mu-link:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.mu-error {
+  padding: 8px 12px;
+  color: var(--danger, #f87171);
+  font-size: 12px;
+}
+
+.mu-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 10px 12px 16px;
+  line-height: 1.6;
+}
+
+.mu-section {
+  margin-bottom: 14px;
+}
+
+.mu-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  padding: 1px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.mu-line-name {
+  min-width: 58px;
+  color: var(--text-secondary, #a1a1aa);
+}
+
+.mu-section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.mu-section-title {
+  font-weight: 600;
+}
+
+.mu-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.mu-tab {
+  border: none;
+  background: none;
+  padding: 0;
+  color: var(--text-secondary, #a1a1aa);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.mu-tab.on {
+  color: var(--accent, #5686fe);
+  font-weight: 600;
+}
+
+.mu-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+}
+
+.mu-table th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--text-secondary, #a1a1aa);
+  padding: 3px 8px 3px 0;
+  border-bottom: 1px solid var(--border-color, rgba(255, 255, 255, 0.08));
+  white-space: nowrap;
+}
+
+.mu-table td {
+  padding: 3px 8px 3px 0;
+  border-bottom: 1px solid var(--border-color, rgba(255, 255, 255, 0.04));
+  white-space: nowrap;
+}
+
+.mu-table .num {
+  text-align: right;
+}
+
+.mu-col-model {
+  max-width: 320px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mu-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.mu-timeline-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 1px 0;
+}
+
+.mu-time {
+  color: var(--text-secondary, #a1a1aa);
+  flex-shrink: 0;
+}
+
+.mu-model {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 260px;
+}
+
+.mu-tok {
+  flex-shrink: 0;
+}
+
+.mu-dim {
+  color: var(--text-secondary, #a1a1aa);
+}
+
+.mu-empty,
+.mu-empty-cell {
+  color: var(--text-secondary, #a1a1aa);
+  font-size: 12px;
+  padding: 6px 0;
+}
+
+.mu-empty code {
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+}
+
+.mu-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  padding-top: 8px;
+  margin-top: 4px;
+  border-top: 1px solid var(--border-color, rgba(255, 255, 255, 0.08));
+  font-size: 12px;
+}
+
+.mu-warn {
+  margin-top: 8px;
+  color: var(--warning, #fbbf24);
+  font-size: 12px;
+}

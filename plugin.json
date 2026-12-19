@@ -1,0 +1,30 @@
+{
+  "id": "mir-usage",
+  "name": "Usage",
+  "version": "0.1.0",
+  "description": "Token 用量与成本面板插件：只读聚合 MIR 的 ACP 用量账本，按天/按模型汇总调用次数、输入输出 token、缓存命中与思考 token，提供轻量侧栏面板与 MCP 工具。",
+  "author": "MIR Community",
+  "main": "main.js",
+  "mainMain": "main-main.js",
+  "engines": {
+    "mir": ">=0.3.33"
+  },
+  "mcpServers": {
+    "usage": {
+      "command": "node",
+      "args": [
+        "${pluginDir}/mcp-server.js"
+      ],
+      "env": {
+        "MIR_USAGE_DATA_DIR": "${pluginDataDir}"
+      },
+      "enabled": true
+    }
+  },
+  "skills": [
+    "skills/usage"
+  ],
+  "rules": [
+    "rules/AGENTS.md"
+  ]
+}
