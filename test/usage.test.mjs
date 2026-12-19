@@ -506,9 +506,9 @@ test('loadUsageSnapshot：空目录 / 空记录文件返回未找到', async () 
 /* ------------------------------ 路径解析（不写死路径） ------------------------------ */
 
 test('resolveDataDir：环境变量优先，其次 userData 约定，其次 home 兜底', () => {
-  assert.equal(resolveDataDir({ env: { MIR_USAGE_DATA_DIR: '/tmp/x' }, home: '/home/u' }), '/tmp/x');
+  assert.equal(resolveDataDir({ env: { MIR_USAGE_DATA_DIR: '/tmp/x' }, home: '/srv/u' }), '/tmp/x');
   assert.equal(resolveDataDir({ env: {}, userData: '/data/app' }), join('/data/app', 'plugin-data', 'mir-usage'));
-  assert.equal(resolveDataDir({ env: {}, home: '/home/u' }), join('/home/u', '.mir', 'plugins-data', 'mir-usage'));
+  assert.equal(resolveDataDir({ env: {}, home: '/srv/u' }), join('/srv/u', '.mir', 'plugins-data', 'mir-usage'));
   assert.equal(resolveDataDir({ env: {} }), '');
 });
 
